@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kios Kafe</title>
+<meta name="claude:search" content="A single-page landing website for Kios Kafe, a coffee shop that sells coffee from Ermera, Timor-Leste. It has a navbar, a hero with an illustration of coffee hills and a cup, an about section, a filterable coffee collection, reasons to choose the shop, a contact form and a footer. Cream and sage colours with a forest green brand and one orange button.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Nunito:wght@700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- 1. Navbar / header -->
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Kios Kafe, back to top">
+      <span class="brand-disc" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l8-8"/></svg>
+      </span>
+      Kios Kafe
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#about">Our story</a>
+      <a href="#coffee">Coffee</a>
+      <a href="#why">Why us</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-forest" href="#coffee">See the coffee</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 2. Hero -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="badge">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l8-8"/></svg>
+          Single origin, Ermera, Timor-Leste
+        </p>
+        <h1>Coffee from the hills of Ermera</h1>
+        <p class="lead">Kios Kafe brews and sells high-quality arabica from Ermera. Drink it here or take a bag of beans home.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#coffee">See the coffee</a>
+          <a class="btn btn-light" href="#about">Read our story</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <svg viewBox="0 0 600 520" role="img" aria-labelledby="heroTitle">
+          <title id="heroTitle">Illustration of green hills with shade trees, a coffee branch with red cherries and a cup of coffee</title>
+          <rect width="600" height="520" fill="var(--sage-1)"/>
+          <circle cx="440" cy="120" r="54" fill="var(--sun)"/>
+          <path d="M0 290 C90 210 160 230 240 180 C320 130 400 170 470 150 C530 135 570 150 600 140 V520 H0z" fill="var(--hill-1)"/>
+          <path d="M0 340 C80 300 150 300 230 270 C320 235 400 270 480 245 C540 228 580 235 600 230 V520 H0z" fill="var(--hill-2)"/>
+          <g fill="var(--forest)">
+            <g transform="translate(120 268)"><rect x="-3" y="0" width="6" height="26" rx="3"/><ellipse cx="0" cy="-8" rx="26" ry="16"/></g>
+            <g transform="translate(330 240)"><rect x="-3" y="0" width="6" height="28" rx="3"/><ellipse cx="0" cy="-10" rx="32" ry="18"/></g>
+            <g transform="translate(500 236)"><rect x="-3" y="0" width="6" height="22" rx="3"/><ellipse cx="0" cy="-8" rx="22" ry="14"/></g>
+          </g>
+          <g fill="var(--forest)" opacity=".55">
+            <circle cx="70" cy="310" r="9"/><circle cx="200" cy="296" r="8"/><circle cx="260" cy="300" r="9"/><circle cx="420" cy="275" r="8"/><circle cx="560" cy="262" r="8"/>
+          </g>
+          <path d="M0 400 C120 370 220 380 320 360 C420 340 520 360 600 350 V520 H0z" fill="var(--hill-3)"/>
+          <!-- coffee branch -->
+          <g stroke="var(--branch)" stroke-width="6" stroke-linecap="round" fill="none">
+            <path d="M-10 250 C60 270 120 320 170 400"/>
+          </g>
+          <g fill="var(--leaf)">
+            <path d="M40 262 C30 220 60 200 92 206 C96 238 74 262 40 262z"/>
+            <path d="M70 280 C110 250 150 262 162 290 C130 312 96 308 70 280z"/>
+            <path d="M118 330 C100 292 124 268 156 266 C168 298 152 324 118 330z"/>
+            <path d="M130 360 C170 342 204 360 208 390 C176 404 146 394 130 360z"/>
+          </g>
+          <g fill="var(--cherry)">
+            <circle cx="62" cy="278" r="10"/><circle cx="78" cy="290" r="9"/><circle cx="60" cy="296" r="9"/>
+            <circle cx="120" cy="312" r="10"/><circle cx="136" cy="322" r="9"/><circle cx="118" cy="330" r="8"/>
+          </g>
+          <g fill="#fff" opacity=".35"><circle cx="59" cy="274" r="3"/><circle cx="117" cy="308" r="3"/></g>
+          <!-- cup -->
+          <g transform="translate(330 330)">
+            <ellipse cx="80" cy="150" rx="150" ry="26" fill="var(--plate-shadow)"/>
+            <ellipse cx="80" cy="140" rx="140" ry="28" fill="var(--plate)"/>
+            <ellipse cx="80" cy="134" rx="104" ry="18" fill="var(--plate-in)"/>
+            <path d="M190 40 C240 40 240 104 184 104" stroke="var(--cup)" stroke-width="18" fill="none" stroke-linecap="round"/>
+            <path d="M-20 20 H180 C180 100 150 140 80 140 C10 140 -20 100 -20 20z" fill="var(--cup)"/>
+            <ellipse cx="80" cy="20" rx="100" ry="20" fill="var(--cup-rim)"/>
+            <ellipse cx="80" cy="22" rx="86" ry="14" fill="var(--coffee)"/>
+            <path d="M60 22 c8 -6 32 -6 40 0 c-8 6 -32 6 -40 0z" fill="var(--crema)"/>
+            <g stroke="var(--steam)" stroke-width="5" stroke-linecap="round" fill="none" class="steam">
+              <path d="M50 -10 c-14 -20 14 -30 0 -50"/>
+              <path d="M84 -14 c-14 -20 14 -30 0 -56"/>
+              <path d="M118 -10 c-14 -20 14 -30 0 -50"/>
+            </g>
+          </g>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 3. About / our story -->
+  <section class="about" id="about">
+    <div class="wrap about-in">
+      <div class="about-panel">
+        <h2>Our story</h2>
+        <p>Kios Kafe started with one idea: serve coffee from Ermera, and serve it well.</p>
+        <p>Ermera is the main coffee-growing municipality of Timor-Leste. Most of its coffee comes from small family farms in the hills, where arabica grows under tall shade trees.</p>
+        <p>We buy beans from this one region, brew them to order in the shop and sell them by the bag, so you can make the same cup at home.</p>
+        <p class="note">Draft copy. Replace with the shop's own history: when it opened, who runs it and which farms it buys from.</p>
+      </div>
+      <ul class="facts">
+        <li>
+          <span class="chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 19l6-9 4 5 3-4 7 8z"/></svg></span>
+          <div><strong>Mountain grown</strong><span>Coffee farms in the hills of Ermera</span></div>
+        </li>
+        <li>
+          <span class="chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path d="M12 13c0-5 3-8 8-8 0 5-3 8-8 8z"/></svg></span>
+          <div><strong>Shade grown</strong><span>Arabica under tall shade trees</span></div>
+        </li>
+        <li>
+          <span class="chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21v-2a4 4 0 014-4h8a4 4 0 014 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+          <div><strong>Small farms</strong><span>Grown mostly by family farmers</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4. Coffee collection / products -->
+  <section class="coffee" id="coffee">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2>Coffee collection</h2>
+        <p>Beans to take home and drinks made in the shop.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter the collection">
+        <button class="filter is-on" data-f="all" aria-pressed="true">All</button>
+        <button class="filter" data-f="beans" aria-pressed="false">Beans</button>
+        <button class="filter" data-f="drinks" aria-pressed="false">Drinks</button>
+      </div>
+      <div class="grid" id="products"></div>
+      <p class="note center">Sample products. Names, sizes and prices are placeholders until the real menu is added.</p>
+    </div>
+  </section>
+
+  <!-- 5. Why choose us -->
+  <section class="why" id="why">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2>Why choose Kios Kafe</h2>
+      </div>
+      <div class="why-grid" id="whyGrid"></div>
+    </div>
+  </section>
+
+  <!-- 6. Contact / call to action -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-in">
+      <div class="contact-info">
+        <h2>Visit us!</h2>
+        <p>Come in for a cup, or ask about beans for your home or office.</p>
+        <dl>
+          <div><dt>Address</dt><dd class="ph">Address to be added</dd></div>
+          <div><dt>Opening hours</dt><dd class="ph">Hours to be added</dd></div>
+          <div><dt>Phone</dt><dd class="ph">Phone number to be added</dd></div>
+          <div><dt>Email</dt><dd class="ph">Email to be added</dd></div>
+        </dl>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <h3>Send a message</h3>
+        <label for="cName">Name</label>
+        <input id="cName" name="name" type="text" autocomplete="name" required>
+        <label for="cEmail">Email</label>
+        <input id="cEmail" name="email" type="email" autocomplete="email" required>
+        <label for="cTopic">About</label>
+        <select id="cTopic" name="topic">
+          <option>A visit to the shop</option>
+          <option>Buying beans</option>
+          <option>Wholesale or office orders</option>
+          <option>Something else</option>
+        </select>
+        <label for="cMsg">Message</label>
+        <textarea id="cMsg" name="message" rows="4" required></textarea>
+        <button class="btn btn-forest" type="submit">Send message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- 7. Footer -->
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="brand" href="#top">
+        <span class="brand-disc" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l8-8"/></svg>
+        </span>
+        Kios Kafe
+      </a>
+      <p>Coffee from Ermera, Timor-Leste.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#about">Our story</a>
+      <a href="#coffee">Coffee</a>
+      <a href="#why">Why us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="copy">&copy; <span id="year">2026</span> Kios Kafe</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
