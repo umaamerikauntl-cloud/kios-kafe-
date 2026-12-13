@@ -9,7 +9,7 @@
 
   const products = [
     { cat: 'beans', icon: 'bag', tag: 'Whole beans', name: 'Ermera house roast', img: 'images/house-roast.jpg', pos: '50% 45%', alt: 'Hands scooping roasted coffee beans from a full bin', note: 'Medium roast, smooth and rounded', size: '250 g bag' },
-    { cat: 'beans', icon: 'bean', tag: 'Whole beans', name: 'Ermera light roast', note: 'Bright, for filter brewing', size: '250 g bag' },
+    { cat: 'beans', icon: 'bean', tag: 'Whole beans', name: 'Ermera light roast', img: 'images/light-roast.jpg', pos: '50% 50%', alt: 'Roasted coffee beans in white bowls, seen from above', note: 'Bright, for filter brewing', size: '250 g bag' },
     { cat: 'beans', icon: 'bag', tag: 'Ground', name: 'Ermera ground coffee', note: 'Ground to order for your brewer', size: '250 g bag' },
     { cat: 'drinks', icon: 'cup', tag: 'In the shop', name: 'Espresso', img: 'images/espresso.jpg', alt: 'White cup of black coffee with crema on a saucer, with coffee beans', note: 'Short and strong', size: 'Single or double' },
     { cat: 'drinks', icon: 'cup', tag: 'In the shop', name: 'Cappuccino', img: 'images/cappuccino.jpg', pos: '50% 52%', alt: 'Takeaway coffee cup with a white lid set in roasted coffee beans', note: 'Espresso with steamed milk foam', size: 'Regular' },
