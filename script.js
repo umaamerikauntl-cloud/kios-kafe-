@@ -13,7 +13,7 @@
     { cat: 'beans', icon: 'bag', tag: 'Ground', name: 'Ermera ground coffee', img: 'images/ground-coffee.jpg', pos: '35% 50%', alt: 'Metal measuring scoop filled with ground coffee', note: 'Ground to order for your brewer', size: '250 g bag' },
     { cat: 'drinks', icon: 'cup', tag: 'In the shop', name: 'Espresso', price: '$1.00', img: 'images/espresso.jpg', alt: 'White cup of black coffee with crema on a saucer, with coffee beans', note: 'Short and strong', size: 'Single or double' },
     { cat: 'drinks', icon: 'cup', tag: 'In the shop', name: 'Cappuccino', price: '$1.50', img: 'images/cappuccino.jpg', pos: '50% 52%', alt: 'Takeaway coffee cup with a white lid set in roasted coffee beans', note: 'Espresso with steamed milk foam', size: 'Regular' },
-    { cat: 'drinks', icon: 'glass', tag: 'In the shop', name: 'Iced coffee', price: '$2.00', img: 'images/iced-coffee.jpg', pos: '50% 45%', alt: 'Iced coffee with milk in a clear plastic cup on a wooden table', note: 'Cold, over ice', size: 'Regular' }
+    { cat: 'drinks', icon: 'glass', tag: 'In the shop', name: 'Iced coffee', price: '$2.00', img: 'images/iced-coffee.jpg', pos: '50% 58%', alt: 'Iced coffee with milk in a clear plastic cup on a white stone board', note: 'Cold, over ice', size: 'Regular' }
   ];
 
   const reasons = [
