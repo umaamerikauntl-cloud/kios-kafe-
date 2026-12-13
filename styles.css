@@ -81,7 +81,7 @@ svg { display: block; }
 .lead { font-size: 18px; color: var(--ink-2); max-width: 44ch; margin-bottom: 28px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero-art { margin: 0; border-radius: var(--r-xl); overflow: hidden; box-shadow: var(--shadow); }
-.hero-art img { display: block; width: 100%; height: auto; aspect-ratio: 654 / 720; max-height: 620px; object-fit: cover; }
+.hero-art img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; max-height: 600px; object-fit: cover; filter: brightness(.72); }
 
 /* 3. about */
 .about { background: var(--sage-4); padding: 80px 0; }
@@ -179,7 +179,7 @@ svg { display: block; }
   .menu .btn { margin-top: 16px; }
   .hero-in { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .hero h1 { max-width: 14ch; }
-  .hero-art img { aspect-ratio: 4 / 3; max-height: 460px; object-position: 50% 15%; }
+  .hero-art img { aspect-ratio: 4 / 3; max-height: 460px; object-position: 50% 40%; }
 }
 @media (max-width: 560px) {
   .grid, .why-grid { grid-template-columns: minmax(0, 1fr); }
