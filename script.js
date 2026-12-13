@@ -1,5 +1,5 @@
 {
-  // Product data. Sample entries: replace names, notes, sizes and prices with the real menu.
+  // Product data. Add a price to each item as it is confirmed; items without one show "$ —".
   const icons = {
     bag: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14h24l3 28H9z"/><path d="M12 14l3-6h18l3 6"/><ellipse cx="24" cy="29" rx="5" ry="7"/><path d="M22 23c3 3-1 9 2 12"/></svg>',
     bean: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="24" cy="24" rx="12" ry="17" transform="rotate(30 24 24)"/><path d="M18 12c8 6 4 18 12 24"/></svg>',
@@ -11,9 +11,9 @@
     { cat: 'beans', icon: 'bag', tag: 'Whole beans', name: 'Ermera house roast', img: 'images/house-roast.jpg', pos: '50% 50%', alt: 'Metal scoop full of roasted coffee beans, held over a pile of beans', note: 'Medium roast, smooth and rounded', size: '250 g bag' },
     { cat: 'beans', icon: 'bean', tag: 'Whole beans', name: 'Ermera light roast', img: 'images/light-roast.jpg', pos: '50% 50%', alt: 'Roasted coffee beans in white bowls, seen from above', note: 'Bright, for filter brewing', size: '250 g bag' },
     { cat: 'beans', icon: 'bag', tag: 'Ground', name: 'Ermera ground coffee', img: 'images/ground-coffee.jpg', pos: '35% 50%', alt: 'Metal measuring scoop filled with ground coffee', note: 'Ground to order for your brewer', size: '250 g bag' },
-    { cat: 'drinks', icon: 'cup', tag: 'In the shop', name: 'Espresso', img: 'images/espresso.jpg', alt: 'White cup of black coffee with crema on a saucer, with coffee beans', note: 'Short and strong', size: 'Single or double' },
-    { cat: 'drinks', icon: 'cup', tag: 'In the shop', name: 'Cappuccino', img: 'images/cappuccino.jpg', pos: '50% 52%', alt: 'Takeaway coffee cup with a white lid set in roasted coffee beans', note: 'Espresso with steamed milk foam', size: 'Regular' },
-    { cat: 'drinks', icon: 'glass', tag: 'In the shop', name: 'Iced coffee', img: 'images/iced-coffee.jpg', pos: '50% 45%', alt: 'Iced coffee with milk in a clear plastic cup on a wooden table', note: 'Cold, over ice', size: 'Regular' }
+    { cat: 'drinks', icon: 'cup', tag: 'In the shop', name: 'Espresso', price: '$1.00', img: 'images/espresso.jpg', alt: 'White cup of black coffee with crema on a saucer, with coffee beans', note: 'Short and strong', size: 'Single or double' },
+    { cat: 'drinks', icon: 'cup', tag: 'In the shop', name: 'Cappuccino', price: '$1.50', img: 'images/cappuccino.jpg', pos: '50% 52%', alt: 'Takeaway coffee cup with a white lid set in roasted coffee beans', note: 'Espresso with steamed milk foam', size: 'Regular' },
+    { cat: 'drinks', icon: 'glass', tag: 'In the shop', name: 'Iced coffee', price: '$2.00', img: 'images/iced-coffee.jpg', pos: '50% 45%', alt: 'Iced coffee with milk in a clear plastic cup on a wooden table', note: 'Cold, over ice', size: 'Regular' }
   ];
 
   const reasons = [
@@ -41,7 +41,7 @@
           <h3>${p.name}</h3>
           <p>${p.note}</p>
           <div class="card-foot">
-            <span class="price">$ —</span>
+            <span class="price">${p.price || '$ —'}</span>
             <small>${p.size}</small>
           </div>
         </article>`).join('');
