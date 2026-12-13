@@ -11,7 +11,7 @@
     { cat: 'beans', icon: 'bag', tag: 'Whole beans', name: 'Ermera house roast', note: 'Medium roast, smooth and rounded', size: '250 g bag' },
     { cat: 'beans', icon: 'bean', tag: 'Whole beans', name: 'Ermera light roast', note: 'Bright, for filter brewing', size: '250 g bag' },
     { cat: 'beans', icon: 'bag', tag: 'Ground', name: 'Ermera ground coffee', note: 'Ground to order for your brewer', size: '250 g bag' },
-    { cat: 'drinks', icon: 'cup', tag: 'In the shop', name: 'Espresso', note: 'Short and strong', size: 'Single or double' },
+    { cat: 'drinks', icon: 'cup', tag: 'In the shop', name: 'Espresso', img: 'images/espresso.jpg', alt: 'White cup of black coffee with crema on a saucer, with coffee beans', note: 'Short and strong', size: 'Single or double' },
     { cat: 'drinks', icon: 'cup', tag: 'In the shop', name: 'Cappuccino', note: 'Espresso with steamed milk foam', size: 'Regular' },
     { cat: 'drinks', icon: 'glass', tag: 'In the shop', name: 'Iced coffee', note: 'Cold, over ice', size: 'Regular' }
   ];
@@ -34,7 +34,9 @@
       .filter(p => filter === 'all' || p.cat === filter)
       .map(p => `
         <article class="card">
-          <div class="card-art" style="color:var(--forest)" aria-hidden="true">${icons[p.icon]}</div>
+          ${p.img
+            ? `<div class="card-art card-photo"><img src="${p.img}" alt="${p.alt}" loading="lazy"></div>`
+            : `<div class="card-art" style="color:var(--forest)" aria-hidden="true">${icons[p.icon]}</div>`}
           <p class="tag">${p.tag}</p>
           <h3>${p.name}</h3>
           <p>${p.note}</p>
