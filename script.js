@@ -1,5 +1,5 @@
 {
-  // Product data. Add a price to each item as it is confirmed; items without one show "$ —".
+  // Product data. Add a price to an item to show it on the card; items without one show no price.
   const icons = {
     bag: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14h24l3 28H9z"/><path d="M12 14l3-6h18l3 6"/><ellipse cx="24" cy="29" rx="5" ry="7"/><path d="M22 23c3 3-1 9 2 12"/></svg>',
     bean: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="24" cy="24" rx="12" ry="17" transform="rotate(30 24 24)"/><path d="M18 12c8 6 4 18 12 24"/></svg>',
@@ -41,7 +41,7 @@
           <h3>${p.name}</h3>
           <p>${p.note}</p>
           <div class="card-foot">
-            <span class="price">${p.price || '$ —'}</span>
+            ${p.price ? `<span class="price">${p.price}</span>` : ''}
             <small>${p.size}</small>
           </div>
         </article>`).join('');
